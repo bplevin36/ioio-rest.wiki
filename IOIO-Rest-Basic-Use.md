@@ -14,6 +14,7 @@ Pin numbers must be integers between 1 and 46 or "led" (for the on-board LED).
 
 ###Digital I/O
 You can learn more about digital I/O [here](https://github.com/ytai/ioio/wiki/Digital-IO) if you'd like more background.
+
 To set a pin to a digital HIGH or LOW value, use the following command:
 
     /digitalout/[Pin Number]/[1 for HIGH, 0 for LOW]
@@ -24,6 +25,7 @@ To poll a pin for its digital input value and display the result in your browser
 
 ###Analog Input
 You can learn more about analog input [here](https://github.com/ytai/ioio/wiki/Analog-Input) if you'd like more background.
+
 To poll a pin for its analog input value and display the result in your browser window, use:
 
     /analogin/[Pin Number]
