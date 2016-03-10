@@ -48,3 +48,4 @@ To set the pulse width of an existing PWM signal on a particular pin, use:
     /pwmpw/[Pin Number]/[pulse width (microseconds)]
 
 ###Pulse Input
+Pulse input is used to measure the duration and frequency of changing digital signals. You can learn more [here](https://github.com/ytai/ioio/wiki/Pulse-Input).
