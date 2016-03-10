@@ -53,3 +53,15 @@ To set the pulse width of an existing PWM signal on a particular pin, use:
 
 ###Pulse Input
 Pulse input is used to measure the duration and frequency of changing digital signals. You can learn more [here](https://github.com/ytai/ioio/wiki/Pulse-Input).
+
+To poll a pin for the latest positive pulse duration and display the result in your browser window, use:
+
+    /pulsepos/[Pin Number]
+
+To poll a pin for the latest neg pulse duration and display the result in your browser window, use:
+
+    /pulseneg/[Pin Number]
+
+To poll a pin for the frequency of the pulse signal and display the result in your browser window, use:
+
+    /pulsefreq/[Pin Number]
