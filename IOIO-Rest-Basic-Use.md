@@ -1,5 +1,5 @@
 ##Basic Use
-Before following the instructions here make sure you [set up your IOIO correctly](https://github.com/bplevin36/ioio-rest/wiki/IOIO_Setup).
+Before following the instructions here make sure you [set up IOIO-rest and your IOIO correctly](https://github.com/bplevin36/ioio-rest/wiki/IOIO_Setup).
 ###Finding the Correct Network IP
 Once you've set up your IOIO correctly and connected your android device to the local network, you need to find the IP address you will use to address your android device. This can be found by going to the Settings -> WiFi menu on your device, tapping on the network you are connected to and looking under the "IP address" field.
 ###Finding the Correct Port Number
