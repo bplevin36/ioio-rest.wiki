@@ -3,5 +3,5 @@ In the future, IOIO-rest will be available as a free app for download from the G
 
 If you don't have an android development environment set up, you'll need to follow the instructions [here](http://developer.android.com/sdk/installing/index.html) first.
 
-###Connecting the IOIO Board
-
+###Downloading the project
+To get the project you can either download the entire zipped project directory from github, then open the project in you IDE, or use the version control tools in your IDE to directly import the project using the github URL.
