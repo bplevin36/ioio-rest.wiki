@@ -8,6 +8,6 @@ The IOIO is well supported and carefully documented, but still has a steep learn
 This project takes the form of an Android app that, when run, sets up a lightweight HTTP server on the target Android device.  The user can then use a machine on the same network to send HTTP requests to the Android device that will implement the core I/O functionality of the IOIO.  This allows a user to write their IOIO application in Python or Javascript or whatever beginner friendly language they choose, as long as they're willing to sacrifice the latency and bandwidth provided by directly coding an Android application.
 
 ###Getting Started
-Initial setup instructions for IOIO-Rest are [here])https://github.com/bplevin36/ioio-rest/wiki/Home/).
+Initial setup instructions for IOIO-Rest are [here](https://github.com/bplevin36/ioio-rest/wiki/Home/).
 
-Prototypes for the HTTP requests used to operate IOIO-Rest are [here](https://github.com/bplevin36/ioio-rest/wiki/Home/).
+Prototypes for the HTTP requests used to operate IOIO-Rest are [here](https://github.com/bplevin36/ioio-rest/wiki/IOIO-Rest-Basic-Use/).
