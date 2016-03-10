@@ -21,7 +21,30 @@ To poll a pin for its digital input value and display the result in your browser
 
     /digitalin/[Pin Number]
 
-###Analog In
+###Analog Input
 To poll a pin for its analog input value and display the result in your browser window, use:
 
     /analogin/[Pin Number]
+
+###PWM Output
+A PWM, or Pulse Width Modulation, signal is type of cyclical digital output. You can read
+more about PWM [here](https://github.com/ytai/ioio/wiki/PWM-Output) if you are unfamiliar. 
+
+Only certain pins can be used for PWM output: consult the table at the bottom of [this page](https://github.com/ytai/ioio/wiki/Getting-To-Know-The-Board). Also, the IOIO board only supports
+the generation of 9 PWM signals at once.
+
+To set up a PWM signal with a particular frequency, use:
+
+    /pwmfreq/[Pin Number]/[freq (HZ)]
+
+To set the duty cycle of an existing PWM signal on a particular pin, use:
+
+    /pwmdc/[Pin Number]/[dc]
+
+Where dc is a floating point value between 0 and 1.
+
+To set the pulse width of an existing PWM signal on a particular pin, use:
+
+    /pwmpw/[Pin Number]/[pulse width (microseconds)]
+
+###Pulse Input
